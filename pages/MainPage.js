@@ -37,7 +37,7 @@ class MainPage {
 
     // Переход на главную страницу
     async goto() {
-        await this.page.goto('/', { waitUntil: 'domcontentloaded' });
+        await this.page.goto('/', { waitUntil: 'domcontentloaded', timeout: 60000 });
     }
 
     // Клик по пункту меню
