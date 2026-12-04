@@ -1,6 +1,6 @@
 # 🚀 Автотесты для сайта СТРОНГТИМ (strongteam.tech)
 
-[![Playwright Tests](https://github.com)](https://github.com)
+[![Playwright Tests](https://github.com/yarmetal/StrongTeamTest/actions/workflows/playwright.yml/badge.svg)](https://github.com/yarmetal/StrongTeamTest/actions/workflows/playwright.yml)
 
 Добро пожаловать в репозиторий с автотестами для сайта [strongteam.tech](https://strongteam.tech).  
 Проект создан в учебных целях, но полностью повторяет структуру реального коммерческого проекта по автоматизации тестирования.
